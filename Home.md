@@ -1,4 +1,4 @@
-# Welcome to the Jawhara-jewelry wiki!
+# Welcome to Jawhara-jewelry Wiki!
 
 
 
